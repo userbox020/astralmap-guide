@@ -1,0 +1,20 @@
+name: Suggestion
+description: Suggest an improvement to AstralMap or the guide. English / Español / Português.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public.** Do not post personal birth data, identifying information, private chart links, exports, screenshots, credentials, or private account information.
+
+        Use fictional examples only. Write in English, Spanish, or Portuguese.
+  - type: input
+    id: change
+    attributes:
+      label: What would you change?
+      description: Name the feature or guide section and describe your idea.
+    validations:
+      required: true
+  - type: input
+    id: benefit
+    attributes:
+      label: What would this make easier?

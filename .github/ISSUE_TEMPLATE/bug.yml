@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a problem with AstralMap or the guide. English / Español / Português.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public.** Do not post personal birth data, identifying information, private chart links, exports, screenshots, credentials, or private account information.
+
+        Use fictional examples only. Write in English, Spanish, or Portuguese.
+  - type: input
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: Name the screen or guide section and list the steps you took.
+    validations:
+      required: true
+  - type: input
+    id: result
+    attributes:
+      label: What happened, and what did you expect instead?
+      description: Describe the difference in your own words without pasting logs.
+    validations:
+      required: true

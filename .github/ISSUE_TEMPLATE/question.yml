@@ -1,0 +1,16 @@
+name: Question
+description: Ask how to use AstralMap or understand the guide. English / Español / Português.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public.** Do not post personal birth data, identifying information, private chart links, exports, screenshots, credentials, or private account information.
+
+        Use fictional examples only. Write in English, Spanish, or Portuguese.
+  - type: input
+    id: question
+    attributes:
+      label: What would you like to know?
+      description: Mention the feature or guide section if it helps.
+    validations:
+      required: true
