@@ -4,8 +4,6 @@ AstralMap calculates your birth chart in your browser and lets you explore plane
 
 **[Open AstralMap](https://astralmap.web.app/)** · [How charts are calculated](CALCULATIONS.md)
 
-**[Download the website source (AGPL-3.0-or-later, ZIP)](https://astralmap.web.app/astralmap-source.zip)**
-
 ## Questions and feedback
 
 > [!WARNING]
